@@ -44,11 +44,11 @@ Archivos: (modelo/brote_aire.ipynb) · (modelo/ComparacionModelo.png)
 Lo que hizo Claude: nos explicó las columnas del dataset y nos propuso preguntas para investigar. También nos guio paso a paso para construir la regresión lineal en Python, ejecutó el cuaderno para comprobar las cifras del encargo y comparó la regresión lineal con el árbol de decisión (MAE y R²). Además, revisó nuestra conclusión y señaló sus límites: el modelo apenas le gana a "mañana igual que hoy", detecta menos de la mitad de los días que superan la norma y el mes no sirve como pista con un solo año de datos.
 Lo que verificamos nosotros: contamos las filas de aire_pm25_diario.csv con supera_norma_37 = SI, con (df["supera_norma_37"] == "SI").sum() en Colab [o =CONTAR.SI(N:N; "SI") en Sheets], y obtuvimos 180, igual que la tarjeta del encargo y que Claude. También ejecutamos nosotros mismos el cuaderno y obtuvimos los mismos errores: 6,42 µg/m³ el modelo perezoso, 3,15 la regresión lineal y 3,24 el árbol.
 
-##📣 Nuestra recomendación
+**##📣 Nuestra recomendación**
 
 El Área Metropolitana puede usar el PM2.5 de hoy como alerta temprana sencilla: si una estación pasa de unos 40 µg/m³, avisar a los colegios, hospitales y deportistas de esa zona que mañana probablemente el aire también estará malo y conviene evitar la actividad física al aire libre. Sin embargo, el modelo no debe ser la única alarma, porque detecta menos de la mitad de los días que superan la norma. Recomendamos combinarlo con el pronóstico del clima del SIATA y reforzar las alertas en febrero y marzo, la temporada en que el aire empeora más.
 
-##🧠 Lo que aprendimos
+**##🧠 Lo que aprendimos**
 
 El aire de mañana se parece mucho al de hoy, y con un modelo simple redujimos el error a la mitad. Pero un buen error promedio no garantiza que el modelo detecte los días peligrosos, que son justamente los que más importan. También aprendimos que la IA propone y nosotros verificamos: comprobar las cifras con nuestras propias manos nos dio confianza en los resultados.
 
