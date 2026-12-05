@@ -3,7 +3,11 @@
 
 
 **Encargo:** [Aire]
-**Equipo:** Jorge Arroyo (@JorgeArroyo5) · Jilber Ibica (@jilberibica) · Luz Cosmos Osorno Gómez (@LuzCosmos) · Leonardo Jimenez (@Leo-Jimenez95)
+**Equipo:** Jorge Arroyo (@JorgeArroyo5) 
+· Jilber Ibica (@jilberibica) 
+· Luz Cosmos Osorno Gómez (@LuzCosmos) 
+· Leonardo Jimenez (@Leo-Jimenez95)
+
 **Taller:** Data Tank · EstudIA · Universidad EAFIT · 5 de diciembre de 2026
 
 ## ❓ La pregunta
