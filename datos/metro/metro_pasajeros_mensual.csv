@@ -1,0 +1,1283 @@
+fecha,anio,mes,linea,tipo,pasajeros
+2011-01-01,2011,1,Línea A,Metro,9939136
+2011-01-01,2011,1,Línea B,Metro,1706614
+2011-01-01,2011,1,Línea J,Metrocable,227784
+2011-01-01,2011,1,Línea K,Metrocable,529086
+2011-01-01,2011,1,Línea L (Arví),Metrocable,109644
+2011-01-01,2011,1,Línea 1 de buses,Metroplús,0
+2011-02-01,2011,2,Línea A,Metro,10412839
+2011-02-01,2011,2,Línea B,Metro,1819092
+2011-02-01,2011,2,Línea J,Metrocable,220832
+2011-02-01,2011,2,Línea K,Metrocable,487609
+2011-02-01,2011,2,Línea L (Arví),Metrocable,64910
+2011-02-01,2011,2,Línea 1 de buses,Metroplús,0
+2011-03-01,2011,3,Línea A,Metro,11617733
+2011-03-01,2011,3,Línea B,Metro,2025996
+2011-03-01,2011,3,Línea J,Metrocable,241408
+2011-03-01,2011,3,Línea K,Metrocable,455580
+2011-03-01,2011,3,Línea L (Arví),Metrocable,57662
+2011-03-01,2011,3,Línea 1 de buses,Metroplús,0
+2011-04-01,2011,4,Línea A,Metro,10556834
+2011-04-01,2011,4,Línea B,Metro,1838067
+2011-04-01,2011,4,Línea J,Metrocable,156812
+2011-04-01,2011,4,Línea K,Metrocable,293890
+2011-04-01,2011,4,Línea L (Arví),Metrocable,58525
+2011-04-01,2011,4,Línea 1 de buses,Metroplús,0
+2011-05-01,2011,5,Línea A,Metro,11610943
+2011-05-01,2011,5,Línea B,Metro,2037374
+2011-05-01,2011,5,Línea J,Metrocable,240581
+2011-05-01,2011,5,Línea K,Metrocable,525054
+2011-05-01,2011,5,Línea L (Arví),Metrocable,62068
+2011-05-01,2011,5,Línea 1 de buses,Metroplús,0
+2011-06-01,2011,6,Línea A,Metro,10889341
+2011-06-01,2011,6,Línea B,Metro,1901605
+2011-06-01,2011,6,Línea J,Metrocable,239021
+2011-06-01,2011,6,Línea K,Metrocable,531382
+2011-06-01,2011,6,Línea L (Arví),Metrocable,114284
+2011-06-01,2011,6,Línea 1 de buses,Metroplús,0
+2011-07-01,2011,7,Línea A,Metro,11200417
+2011-07-01,2011,7,Línea B,Metro,1953089
+2011-07-01,2011,7,Línea J,Metrocable,252894
+2011-07-01,2011,7,Línea K,Metrocable,544120
+2011-07-01,2011,7,Línea L (Arví),Metrocable,105380
+2011-07-01,2011,7,Línea 1 de buses,Metroplús,0
+2011-08-01,2011,8,Línea A,Metro,12327129
+2011-08-01,2011,8,Línea B,Metro,2159626
+2011-08-01,2011,8,Línea J,Metrocable,260463
+2011-08-01,2011,8,Línea K,Metrocable,552040
+2011-08-01,2011,8,Línea L (Arví),Metrocable,82733
+2011-08-01,2011,8,Línea 1 de buses,Metroplús,0
+2011-09-01,2011,9,Línea A,Metro,11779626
+2011-09-01,2011,9,Línea B,Metro,2058446
+2011-09-01,2011,9,Línea J,Metrocable,257191
+2011-09-01,2011,9,Línea K,Metrocable,439345
+2011-09-01,2011,9,Línea L (Arví),Metrocable,51160
+2011-09-01,2011,9,Línea 1 de buses,Metroplús,0
+2011-10-01,2011,10,Línea A,Metro,11733842
+2011-10-01,2011,10,Línea B,Metro,2066289
+2011-10-01,2011,10,Línea J,Metrocable,267591
+2011-10-01,2011,10,Línea K,Metrocable,564963
+2011-10-01,2011,10,Línea L (Arví),Metrocable,71958
+2011-10-01,2011,10,Línea 1 de buses,Metroplús,0
+2011-11-01,2011,11,Línea A,Metro,11400883
+2011-11-01,2011,11,Línea B,Metro,1970083
+2011-11-01,2011,11,Línea J,Metrocable,249783
+2011-11-01,2011,11,Línea K,Metrocable,530352
+2011-11-01,2011,11,Línea L (Arví),Metrocable,66532
+2011-11-01,2011,11,Línea 1 de buses,Metroplús,0
+2011-12-01,2011,12,Línea A,Metro,12699496
+2011-12-01,2011,12,Línea B,Metro,2044723
+2011-12-01,2011,12,Línea J,Metrocable,281159
+2011-12-01,2011,12,Línea K,Metrocable,617214
+2011-12-01,2011,12,Línea L (Arví),Metrocable,98438
+2011-12-01,2011,12,Línea 1 de buses,Metroplús,146265
+2012-01-01,2012,1,Línea A,Metro,10856228
+2012-01-01,2012,1,Línea B,Metro,1845668
+2012-01-01,2012,1,Línea J,Metrocable,258750
+2012-01-01,2012,1,Línea K,Metrocable,565919
+2012-01-01,2012,1,Línea L (Arví),Metrocable,132501
+2012-01-01,2012,1,Línea 1 de buses,Metroplús,583708
+2012-02-01,2012,2,Línea A,Metro,11036302
+2012-02-01,2012,2,Línea B,Metro,1965248
+2012-02-01,2012,2,Línea J,Metrocable,263135
+2012-02-01,2012,2,Línea K,Metrocable,516502
+2012-02-01,2012,2,Línea L (Arví),Metrocable,63052
+2012-02-01,2012,2,Línea 1 de buses,Metroplús,693971
+2012-03-01,2012,3,Línea A,Metro,11644122
+2012-03-01,2012,3,Línea B,Metro,2074265
+2012-03-01,2012,3,Línea J,Metrocable,262493
+2012-03-01,2012,3,Línea K,Metrocable,545087
+2012-03-01,2012,3,Línea L (Arví),Metrocable,64395
+2012-03-01,2012,3,Línea 1 de buses,Metroplús,769733
+2012-04-01,2012,4,Línea A,Metro,10463017
+2012-04-01,2012,4,Línea B,Metro,1855716
+2012-04-01,2012,4,Línea J,Metrocable,189889
+2012-04-01,2012,4,Línea K,Metrocable,301056
+2012-04-01,2012,4,Línea L (Arví),Metrocable,57841
+2012-04-01,2012,4,Línea 1 de buses,Metroplús,730833
+2012-05-01,2012,5,Línea A,Metro,11575305
+2012-05-01,2012,5,Línea B,Metro,2064861
+2012-05-01,2012,5,Línea J,Metrocable,185870
+2012-05-01,2012,5,Línea K,Metrocable,520852
+2012-05-01,2012,5,Línea L (Arví),Metrocable,57399
+2012-05-01,2012,5,Línea 1 de buses,Metroplús,835772
+2012-06-01,2012,6,Línea A,Metro,11085433
+2012-06-01,2012,6,Línea B,Metro,1896190
+2012-06-01,2012,6,Línea J,Metrocable,263926
+2012-06-01,2012,6,Línea K,Metrocable,534817
+2012-06-01,2012,6,Línea L (Arví),Metrocable,100702
+2012-06-01,2012,6,Línea 1 de buses,Metroplús,782014
+2012-07-01,2012,7,Línea A,Metro,11193306
+2012-07-01,2012,7,Línea B,Metro,1973758
+2012-07-01,2012,7,Línea J,Metrocable,276841
+2012-07-01,2012,7,Línea K,Metrocable,545578
+2012-07-01,2012,7,Línea L (Arví),Metrocable,89983
+2012-07-01,2012,7,Línea 1 de buses,Metroplús,825996
+2012-08-01,2012,8,Línea A,Metro,12155283
+2012-08-01,2012,8,Línea B,Metro,2148709
+2012-08-01,2012,8,Línea J,Metrocable,286231
+2012-08-01,2012,8,Línea K,Metrocable,555756
+2012-08-01,2012,8,Línea L (Arví),Metrocable,83643
+2012-08-01,2012,8,Línea 1 de buses,Metroplús,952793
+2012-09-01,2012,9,Línea A,Metro,11664331
+2012-09-01,2012,9,Línea B,Metro,2057264
+2012-09-01,2012,9,Línea J,Metrocable,285202
+2012-09-01,2012,9,Línea K,Metrocable,541430
+2012-09-01,2012,9,Línea L (Arví),Metrocable,61751
+2012-09-01,2012,9,Línea 1 de buses,Metroplús,978363
+2012-10-01,2012,10,Línea A,Metro,12455682
+2012-10-01,2012,10,Línea B,Metro,2183514
+2012-10-01,2012,10,Línea J,Metrocable,297366
+2012-10-01,2012,10,Línea K,Metrocable,568586
+2012-10-01,2012,10,Línea L (Arví),Metrocable,63329
+2012-10-01,2012,10,Línea 1 de buses,Metroplús,1070447
+2012-11-01,2012,11,Línea A,Metro,11943062
+2012-11-01,2012,11,Línea B,Metro,2064561
+2012-11-01,2012,11,Línea J,Metrocable,285364
+2012-11-01,2012,11,Línea K,Metrocable,531304
+2012-11-01,2012,11,Línea L (Arví),Metrocable,65179
+2012-11-01,2012,11,Línea 1 de buses,Metroplús,1021419
+2012-12-01,2012,12,Línea A,Metro,12508440
+2012-12-01,2012,12,Línea B,Metro,2046501
+2012-12-01,2012,12,Línea J,Metrocable,314662
+2012-12-01,2012,12,Línea K,Metrocable,603826
+2012-12-01,2012,12,Línea L (Arví),Metrocable,97437
+2012-12-01,2012,12,Línea 1 de buses,Metroplús,966684
+2013-01-01,2013,1,Cuenca 3,Buses integrados,0
+2013-01-01,2013,1,Cuenca 6,Buses integrados,0
+2013-01-01,2013,1,Línea A,Metro,11089068
+2013-01-01,2013,1,Línea B,Metro,1868187
+2013-01-01,2013,1,Línea J,Metrocable,282826
+2013-01-01,2013,1,Línea K,Metrocable,559307
+2013-01-01,2013,1,Línea L (Arví),Metrocable,111860
+2013-01-01,2013,1,Línea 1 de buses,Metroplús,922144
+2013-01-01,2013,1,Línea 2 de buses,Metroplús,0
+2013-02-01,2013,2,Cuenca 3,Buses integrados,0
+2013-02-01,2013,2,Cuenca 6,Buses integrados,0
+2013-02-01,2013,2,Línea A,Metro,11293626
+2013-02-01,2013,2,Línea B,Metro,1941982
+2013-02-01,2013,2,Línea J,Metrocable,278007
+2013-02-01,2013,2,Línea K,Metrocable,498808
+2013-02-01,2013,2,Línea L (Arví),Metrocable,42954
+2013-02-01,2013,2,Línea 1 de buses,Metroplús,1038173
+2013-02-01,2013,2,Línea 2 de buses,Metroplús,0
+2013-03-01,2013,3,Cuenca 3,Buses integrados,0
+2013-03-01,2013,3,Cuenca 6,Buses integrados,0
+2013-03-01,2013,3,Línea A,Metro,11365510
+2013-03-01,2013,3,Línea B,Metro,1968200
+2013-03-01,2013,3,Línea J,Metrocable,218378
+2013-03-01,2013,3,Línea K,Metrocable,535199
+2013-03-01,2013,3,Línea L (Arví),Metrocable,82736
+2013-03-01,2013,3,Línea 1 de buses,Metroplús,1042564
+2013-03-01,2013,3,Línea 2 de buses,Metroplús,0
+2013-04-01,2013,4,Cuenca 3,Buses integrados,0
+2013-04-01,2013,4,Cuenca 6,Buses integrados,0
+2013-04-01,2013,4,Línea A,Metro,12444683
+2013-04-01,2013,4,Línea B,Metro,2125663
+2013-04-01,2013,4,Línea J,Metrocable,301541
+2013-04-01,2013,4,Línea K,Metrocable,347071
+2013-04-01,2013,4,Línea L (Arví),Metrocable,31956
+2013-04-01,2013,4,Línea 1 de buses,Metroplús,1214188
+2013-04-01,2013,4,Línea 2 de buses,Metroplús,18878
+2013-05-01,2013,5,Cuenca 3,Buses integrados,0
+2013-05-01,2013,5,Cuenca 6,Buses integrados,0
+2013-05-01,2013,5,Línea A,Metro,12438537
+2013-05-01,2013,5,Línea B,Metro,2148391
+2013-05-01,2013,5,Línea J,Metrocable,312079
+2013-05-01,2013,5,Línea K,Metrocable,549039
+2013-05-01,2013,5,Línea L (Arví),Metrocable,54575
+2013-05-01,2013,5,Línea 1 de buses,Metroplús,1324964
+2013-05-01,2013,5,Línea 2 de buses,Metroplús,112898
+2013-06-01,2013,6,Cuenca 3,Buses integrados,0
+2013-06-01,2013,6,Cuenca 6,Buses integrados,0
+2013-06-01,2013,6,Línea A,Metro,11793653
+2013-06-01,2013,6,Línea B,Metro,1990734
+2013-06-01,2013,6,Línea J,Metrocable,307580
+2013-06-01,2013,6,Línea K,Metrocable,561938
+2013-06-01,2013,6,Línea L (Arví),Metrocable,98370
+2013-06-01,2013,6,Línea 1 de buses,Metroplús,1217463
+2013-06-01,2013,6,Línea 2 de buses,Metroplús,118600
+2013-07-01,2013,7,Cuenca 3,Buses integrados,0
+2013-07-01,2013,7,Cuenca 6,Buses integrados,0
+2013-07-01,2013,7,Línea A,Metro,12719495
+2013-07-01,2013,7,Línea B,Metro,2152293
+2013-07-01,2013,7,Línea J,Metrocable,326313
+2013-07-01,2013,7,Línea K,Metrocable,588815
+2013-07-01,2013,7,Línea L (Arví),Metrocable,86406
+2013-07-01,2013,7,Línea 1 de buses,Metroplús,1351201
+2013-07-01,2013,7,Línea 2 de buses,Metroplús,102249
+2013-08-01,2013,8,Cuenca 3,Buses integrados,0
+2013-08-01,2013,8,Cuenca 6,Buses integrados,0
+2013-08-01,2013,8,Línea A,Metro,13271147
+2013-08-01,2013,8,Línea B,Metro,2290711
+2013-08-01,2013,8,Línea J,Metrocable,343323
+2013-08-01,2013,8,Línea K,Metrocable,577013
+2013-08-01,2013,8,Línea L (Arví),Metrocable,79313
+2013-08-01,2013,8,Línea 1 de buses,Metroplús,1427775
+2013-08-01,2013,8,Línea 2 de buses,Metroplús,143478
+2013-09-01,2013,9,Cuenca 3,Buses integrados,0
+2013-09-01,2013,9,Cuenca 6,Buses integrados,0
+2013-09-01,2013,9,Línea A,Metro,12975914
+2013-09-01,2013,9,Línea B,Metro,2211821
+2013-09-01,2013,9,Línea J,Metrocable,340583
+2013-09-01,2013,9,Línea K,Metrocable,563977
+2013-09-01,2013,9,Línea L (Arví),Metrocable,51831
+2013-09-01,2013,9,Línea 1 de buses,Metroplús,1401196
+2013-09-01,2013,9,Línea 2 de buses,Metroplús,150268
+2013-10-01,2013,10,Cuenca 3,Buses integrados,7200
+2013-10-01,2013,10,Cuenca 6,Buses integrados,1271
+2013-10-01,2013,10,Línea A,Metro,13548928
+2013-10-01,2013,10,Línea B,Metro,2301295
+2013-10-01,2013,10,Línea J,Metrocable,359663
+2013-10-01,2013,10,Línea K,Metrocable,589008
+2013-10-01,2013,10,Línea L (Arví),Metrocable,64556
+2013-10-01,2013,10,Línea 1 de buses,Metroplús,1453615
+2013-10-01,2013,10,Línea 2 de buses,Metroplús,159941
+2013-11-01,2013,11,Cuenca 3,Buses integrados,70002
+2013-11-01,2013,11,Cuenca 6,Buses integrados,68222
+2013-11-01,2013,11,Línea A,Metro,12990948
+2013-11-01,2013,11,Línea B,Metro,2208810
+2013-11-01,2013,11,Línea J,Metrocable,347354
+2013-11-01,2013,11,Línea K,Metrocable,573924
+2013-11-01,2013,11,Línea L (Arví),Metrocable,62073
+2013-11-01,2013,11,Línea 1 de buses,Metroplús,1373085
+2013-11-01,2013,11,Línea 2 de buses,Metroplús,160376
+2013-12-01,2013,12,Cuenca 3,Buses integrados,168976
+2013-12-01,2013,12,Cuenca 6,Buses integrados,115126
+2013-12-01,2013,12,Línea A,Metro,13763172
+2013-12-01,2013,12,Línea B,Metro,2203075
+2013-12-01,2013,12,Línea J,Metrocable,381337
+2013-12-01,2013,12,Línea K,Metrocable,655997
+2013-12-01,2013,12,Línea L (Arví),Metrocable,84273
+2013-12-01,2013,12,Línea 1 de buses,Metroplús,1406731
+2013-12-01,2013,12,Línea 2 de buses,Metroplús,194409
+2014-01-01,2014,1,Cuenca 3,Buses integrados,316701
+2014-01-01,2014,1,Cuenca 6,Buses integrados,351219
+2014-01-01,2014,1,Línea A,Metro,11004939
+2014-01-01,2014,1,Línea B,Metro,1933935
+2014-01-01,2014,1,Línea J,Metrocable,345444
+2014-01-01,2014,1,Línea K,Metrocable,587108
+2014-01-01,2014,1,Línea L (Arví),Metrocable,95939
+2014-01-01,2014,1,Línea 1 de buses,Metroplús,1522406
+2014-01-01,2014,1,Línea 2 de buses,Metroplús,297319
+2014-02-01,2014,2,Cuenca 3,Buses integrados,432021
+2014-02-01,2014,2,Cuenca 6,Buses integrados,603484
+2014-02-01,2014,2,Línea A,Metro,12101453
+2014-02-01,2014,2,Línea B,Metro,2118215
+2014-02-01,2014,2,Línea J,Metrocable,341398
+2014-02-01,2014,2,Línea K,Metrocable,538230
+2014-02-01,2014,2,Línea L (Arví),Metrocable,50337
+2014-02-01,2014,2,Línea 1 de buses,Metroplús,1697048
+2014-02-01,2014,2,Línea 2 de buses,Metroplús,333310
+2014-03-01,2014,3,Cuenca 3,Buses integrados,479384
+2014-03-01,2014,3,Cuenca 6,Buses integrados,777221
+2014-03-01,2014,3,Línea A,Metro,12141808
+2014-03-01,2014,3,Línea B,Metro,2264728
+2014-03-01,2014,3,Línea J,Metrocable,378298
+2014-03-01,2014,3,Línea K,Metrocable,595987
+2014-03-01,2014,3,Línea L (Arví),Metrocable,56803
+2014-03-01,2014,3,Línea 1 de buses,Metroplús,1841105
+2014-03-01,2014,3,Línea 2 de buses,Metroplús,397760
+2014-04-01,2014,4,Cuenca 3,Buses integrados,434928
+2014-04-01,2014,4,Cuenca 6,Buses integrados,763922
+2014-04-01,2014,4,Línea A,Metro,12189994
+2014-04-01,2014,4,Línea B,Metro,2136594
+2014-04-01,2014,4,Línea J,Metrocable,353396
+2014-04-01,2014,4,Línea K,Metrocable,564910
+2014-04-01,2014,4,Línea L (Arví),Metrocable,74616
+2014-04-01,2014,4,Línea 1 de buses,Metroplús,1689960
+2014-04-01,2014,4,Línea 2 de buses,Metroplús,349969
+2014-05-01,2014,5,Cuenca 3,Buses integrados,464532
+2014-05-01,2014,5,Cuenca 6,Buses integrados,824404
+2014-05-01,2014,5,Línea A,Metro,13301809
+2014-05-01,2014,5,Línea B,Metro,2308809
+2014-05-01,2014,5,Línea J,Metrocable,375397
+2014-05-01,2014,5,Línea K,Metrocable,587954
+2014-05-01,2014,5,Línea L (Arví),Metrocable,48108
+2014-05-01,2014,5,Línea 1 de buses,Metroplús,1843662
+2014-05-01,2014,5,Línea 2 de buses,Metroplús,376770
+2014-06-01,2014,6,Cuenca 3,Buses integrados,405643
+2014-06-01,2014,6,Cuenca 6,Buses integrados,736928
+2014-06-01,2014,6,Línea A,Metro,12029612
+2014-06-01,2014,6,Línea B,Metro,2026689
+2014-06-01,2014,6,Línea J,Metrocable,317707
+2014-06-01,2014,6,Línea K,Metrocable,477690
+2014-06-01,2014,6,Línea L (Arví),Metrocable,70783
+2014-06-01,2014,6,Línea 1 de buses,Metroplús,1600370
+2014-06-01,2014,6,Línea 2 de buses,Metroplús,328028
+2014-07-01,2014,7,Cuenca 3,Buses integrados,480761
+2014-07-01,2014,7,Cuenca 6,Buses integrados,844952
+2014-07-01,2014,7,Línea A,Metro,13596987
+2014-07-01,2014,7,Línea B,Metro,2297422
+2014-07-01,2014,7,Línea J,Metrocable,386238
+2014-07-01,2014,7,Línea K,Metrocable,611185
+2014-07-01,2014,7,Línea L (Arví),Metrocable,69405
+2014-07-01,2014,7,Línea 1 de buses,Metroplús,1806315
+2014-07-01,2014,7,Línea 2 de buses,Metroplús,377232
+2014-08-01,2014,8,Cuenca 3,Buses integrados,478733
+2014-08-01,2014,8,Cuenca 6,Buses integrados,861998
+2014-08-01,2014,8,Línea A,Metro,13656347
+2014-08-01,2014,8,Línea B,Metro,2367297
+2014-08-01,2014,8,Línea J,Metrocable,370080
+2014-08-01,2014,8,Línea K,Metrocable,605479
+2014-08-01,2014,8,Línea L (Arví),Metrocable,88000
+2014-08-01,2014,8,Línea 1 de buses,Metroplús,1859471
+2014-08-01,2014,8,Línea 2 de buses,Metroplús,361626
+2014-09-01,2014,9,Cuenca 3,Buses integrados,489630
+2014-09-01,2014,9,Cuenca 6,Buses integrados,907280
+2014-09-01,2014,9,Línea A,Metro,13876280
+2014-09-01,2014,9,Línea B,Metro,2362408
+2014-09-01,2014,9,Línea J,Metrocable,371036
+2014-09-01,2014,9,Línea K,Metrocable,584510
+2014-09-01,2014,9,Línea L (Arví),Metrocable,46398
+2014-09-01,2014,9,Línea 1 de buses,Metroplús,1852990
+2014-09-01,2014,9,Línea 2 de buses,Metroplús,362362
+2014-10-01,2014,10,Cuenca 3,Buses integrados,494671
+2014-10-01,2014,10,Cuenca 6,Buses integrados,924596
+2014-10-01,2014,10,Línea A,Metro,14458862
+2014-10-01,2014,10,Línea B,Metro,2457612
+2014-10-01,2014,10,Línea J,Metrocable,383101
+2014-10-01,2014,10,Línea K,Metrocable,604380
+2014-10-01,2014,10,Línea L (Arví),Metrocable,55807
+2014-10-01,2014,10,Línea 1 de buses,Metroplús,1878149
+2014-10-01,2014,10,Línea 2 de buses,Metroplús,365020
+2014-11-01,2014,11,Cuenca 3,Buses integrados,455002
+2014-11-01,2014,11,Cuenca 6,Buses integrados,872802
+2014-11-01,2014,11,Línea A,Metro,13573843
+2014-11-01,2014,11,Línea B,Metro,2306473
+2014-11-01,2014,11,Línea J,Metrocable,364854
+2014-11-01,2014,11,Línea K,Metrocable,457103
+2014-11-01,2014,11,Línea L (Arví),Metrocable,50904
+2014-11-01,2014,11,Línea 1 de buses,Metroplús,1782297
+2014-11-01,2014,11,Línea 2 de buses,Metroplús,334208
+2014-12-01,2014,12,Cuenca 3,Buses integrados,447203
+2014-12-01,2014,12,Cuenca 6,Buses integrados,821398
+2014-12-01,2014,12,Línea A,Metro,14515230
+2014-12-01,2014,12,Línea B,Metro,2322375
+2014-12-01,2014,12,Línea J,Metrocable,398255
+2014-12-01,2014,12,Línea K,Metrocable,654265
+2014-12-01,2014,12,Línea L (Arví),Metrocable,94022
+2014-12-01,2014,12,Línea 1 de buses,Metroplús,1752707
+2014-12-01,2014,12,Línea 2 de buses,Metroplús,342936
+2015-01-01,2015,1,Cuenca 3,Buses integrados,419735
+2015-01-01,2015,1,Cuenca 6,Buses integrados,797228
+2015-01-01,2015,1,Línea A,Metro,12680744
+2015-01-01,2015,1,Línea B,Metro,2099776
+2015-01-01,2015,1,Línea J,Metrocable,364924
+2015-01-01,2015,1,Línea K,Metrocable,612375
+2015-01-01,2015,1,Línea L (Arví),Metrocable,118857
+2015-01-01,2015,1,Línea 1 de buses,Metroplús,1594309
+2015-01-01,2015,1,Línea 2 de buses,Metroplús,309668
+2015-02-01,2015,2,Cuenca 3,Buses integrados,459497
+2015-02-01,2015,2,Cuenca 6,Buses integrados,859296
+2015-02-01,2015,2,Línea A,Metro,13274427
+2015-02-01,2015,2,Línea B,Metro,2270327
+2015-02-01,2015,2,Línea J,Metrocable,357187
+2015-02-01,2015,2,Línea K,Metrocable,560164
+2015-02-01,2015,2,Línea L (Arví),Metrocable,50941
+2015-02-01,2015,2,Línea 1 de buses,Metroplús,1789746
+2015-02-01,2015,2,Línea 2 de buses,Metroplús,338705
+2015-03-01,2015,3,Cuenca 3,Buses integrados,489773
+2015-03-01,2015,3,Cuenca 6,Buses integrados,916217
+2015-03-01,2015,3,Línea A,Metro,14252048
+2015-03-01,2015,3,Línea B,Metro,2441014
+2015-03-01,2015,3,Línea J,Metrocable,386881
+2015-03-01,2015,3,Línea K,Metrocable,611305
+2015-03-01,2015,3,Línea L (Arví),Metrocable,65005
+2015-03-01,2015,3,Línea 1 de buses,Metroplús,1878140
+2015-03-01,2015,3,Línea 2 de buses,Metroplús,356399
+2015-04-01,2015,4,Cuenca 3,Buses integrados,471303
+2015-04-01,2015,4,Cuenca 6,Buses integrados,885061
+2015-04-01,2015,4,Línea A,Metro,13848320
+2015-04-01,2015,4,Línea B,Metro,2379834
+2015-04-01,2015,4,Línea J,Metrocable,371154
+2015-04-01,2015,4,Línea K,Metrocable,580095
+2015-04-01,2015,4,Línea L (Arví),Metrocable,63286
+2015-04-01,2015,4,Línea 1 de buses,Metroplús,1816887
+2015-04-01,2015,4,Línea 2 de buses,Metroplús,332086
+2015-05-01,2015,5,Cuenca 3,Buses integrados,484266
+2015-05-01,2015,5,Cuenca 6,Buses integrados,916787
+2015-05-01,2015,5,Línea A,Metro,14201302
+2015-05-01,2015,5,Línea B,Metro,2435841
+2015-05-01,2015,5,Línea J,Metrocable,394017
+2015-05-01,2015,5,Línea K,Metrocable,607246
+2015-05-01,2015,5,Línea L (Arví),Metrocable,71681
+2015-05-01,2015,5,Línea 1 de buses,Metroplús,1879227
+2015-05-01,2015,5,Línea 2 de buses,Metroplús,331802
+2015-06-01,2015,6,Cuenca 3,Buses integrados,462444
+2015-06-01,2015,6,Cuenca 6,Buses integrados,857703
+2015-06-01,2015,6,Línea A,Metro,13705567
+2015-06-01,2015,6,Línea B,Metro,2263646
+2015-06-01,2015,6,Línea J,Metrocable,388261
+2015-06-01,2015,6,Línea K,Metrocable,607976
+2015-06-01,2015,6,Línea L (Arví),Metrocable,92863
+2015-06-01,2015,6,Línea 1 de buses,Metroplús,1728481
+2015-06-01,2015,6,Línea 2 de buses,Metroplús,309790
+2015-07-01,2015,7,Cuenca 3,Buses integrados,539714
+2015-07-01,2015,7,Cuenca 6,Buses integrados,977677
+2015-07-01,2015,7,Línea A,Metro,14898532
+2015-07-01,2015,7,Línea B,Metro,2522206
+2015-07-01,2015,7,Línea J,Metrocable,190039
+2015-07-01,2015,7,Línea K,Metrocable,161556
+2015-07-01,2015,7,Línea L (Arví),Metrocable,8832
+2015-07-01,2015,7,Línea 1 de buses,Metroplús,1909444
+2015-07-01,2015,7,Línea 2 de buses,Metroplús,345207
+2015-08-01,2015,8,Cuenca 3,Buses integrados,537028
+2015-08-01,2015,8,Cuenca 6,Buses integrados,971531
+2015-08-01,2015,8,Línea A,Metro,14873141
+2015-08-01,2015,8,Línea B,Metro,2558939
+2015-08-01,2015,8,Línea J,Metrocable,427918
+2015-08-01,2015,8,Línea K,Metrocable,627058
+2015-08-01,2015,8,Línea L (Arví),Metrocable,98380
+2015-08-01,2015,8,Línea 1 de buses,Metroplús,1952879
+2015-08-01,2015,8,Línea 2 de buses,Metroplús,336823
+2015-09-01,2015,9,Cuenca 3,Buses integrados,559120
+2015-09-01,2015,9,Cuenca 6,Buses integrados,1034346
+2015-09-01,2015,9,Línea A,Metro,15259578
+2015-09-01,2015,9,Línea B,Metro,2563185
+2015-09-01,2015,9,Línea J,Metrocable,416523
+2015-09-01,2015,9,Línea K,Metrocable,620170
+2015-09-01,2015,9,Línea L (Arví),Metrocable,56535
+2015-09-01,2015,9,Línea 1 de buses,Metroplús,1978038
+2015-09-01,2015,9,Línea 2 de buses,Metroplús,349343
+2015-10-01,2015,10,Cuenca 3,Buses integrados,570201
+2015-10-01,2015,10,Cuenca 6,Buses integrados,1071318
+2015-10-01,2015,10,Línea A,Metro,15367531
+2015-10-01,2015,10,Línea B,Metro,2588079
+2015-10-01,2015,10,Línea J,Metrocable,422395
+2015-10-01,2015,10,Línea K,Metrocable,634265
+2015-10-01,2015,10,Línea L (Arví),Metrocable,68698
+2015-10-01,2015,10,Línea 1 de buses,Metroplús,1965176
+2015-10-01,2015,10,Línea 2 de buses,Metroplús,348987
+2015-11-01,2015,11,Cuenca 3,Buses integrados,519261
+2015-11-01,2015,11,Cuenca 6,Buses integrados,994328
+2015-11-01,2015,11,Línea A,Metro,14881312
+2015-11-01,2015,11,Línea B,Metro,2469658
+2015-11-01,2015,11,Línea J,Metrocable,420042
+2015-11-01,2015,11,Línea K,Metrocable,618303
+2015-11-01,2015,11,Línea L (Arví),Metrocable,73400
+2015-11-01,2015,11,Línea 1 de buses,Metroplús,1876598
+2015-11-01,2015,11,Línea 2 de buses,Metroplús,320606
+2015-12-01,2015,12,Cuenca 3,Buses integrados,493007
+2015-12-01,2015,12,Cuenca 6,Buses integrados,938575
+2015-12-01,2015,12,Línea A,Metro,15551802
+2015-12-01,2015,12,Línea B,Metro,2456015
+2015-12-01,2015,12,Línea J,Metrocable,355107
+2015-12-01,2015,12,Línea K,Metrocable,683135
+2015-12-01,2015,12,Línea L (Arví),Metrocable,120637
+2015-12-01,2015,12,Línea 1 de buses,Metroplús,1822264
+2015-12-01,2015,12,Línea 2 de buses,Metroplús,330811
+2016-01-01,2016,1,Cuenca 3,Buses integrados,454014
+2016-01-01,2016,1,Cuenca 5,Buses integrados,0
+2016-01-01,2016,1,Cuenca 6,Buses integrados,873973
+2016-01-01,2016,1,Cuenca 7,Buses integrados,47442
+2016-01-01,2016,1,Línea A,Metro,13219958
+2016-01-01,2016,1,Línea B,Metro,2175365
+2016-01-01,2016,1,Línea H,Metrocable,0
+2016-01-01,2016,1,Línea J,Metrocable,373947
+2016-01-01,2016,1,Línea K,Metrocable,622499
+2016-01-01,2016,1,Línea L (Arví),Metrocable,134233
+2016-01-01,2016,1,Línea 1 de buses,Metroplús,1611116
+2016-01-01,2016,1,Línea 2 de buses,Metroplús,292859
+2016-01-01,2016,1,Tranvía de Ayacucho,Tranvía,0
+2016-02-01,2016,2,Cuenca 3,Buses integrados,537662
+2016-02-01,2016,2,Cuenca 5,Buses integrados,0
+2016-02-01,2016,2,Cuenca 6,Buses integrados,1010469
+2016-02-01,2016,2,Cuenca 7,Buses integrados,361938
+2016-02-01,2016,2,Línea A,Metro,14322955
+2016-02-01,2016,2,Línea B,Metro,2471380
+2016-02-01,2016,2,Línea H,Metrocable,0
+2016-02-01,2016,2,Línea J,Metrocable,391716
+2016-02-01,2016,2,Línea K,Metrocable,589059
+2016-02-01,2016,2,Línea L (Arví),Metrocable,63534
+2016-02-01,2016,2,Línea 1 de buses,Metroplús,1921758
+2016-02-01,2016,2,Línea 2 de buses,Metroplús,334647
+2016-02-01,2016,2,Tranvía de Ayacucho,Tranvía,0
+2016-03-01,2016,3,Cuenca 3,Buses integrados,530246
+2016-03-01,2016,3,Cuenca 5,Buses integrados,0
+2016-03-01,2016,3,Cuenca 6,Buses integrados,1005938
+2016-03-01,2016,3,Cuenca 7,Buses integrados,362126
+2016-03-01,2016,3,Línea A,Metro,14118124
+2016-03-01,2016,3,Línea B,Metro,2439102
+2016-03-01,2016,3,Línea H,Metrocable,0
+2016-03-01,2016,3,Línea J,Metrocable,390073
+2016-03-01,2016,3,Línea K,Metrocable,612385
+2016-03-01,2016,3,Línea L (Arví),Metrocable,93681
+2016-03-01,2016,3,Línea 1 de buses,Metroplús,1865614
+2016-03-01,2016,3,Línea 2 de buses,Metroplús,325237
+2016-03-01,2016,3,Tranvía de Ayacucho,Tranvía,8829
+2016-04-01,2016,4,Cuenca 3,Buses integrados,554154
+2016-04-01,2016,4,Cuenca 5,Buses integrados,0
+2016-04-01,2016,4,Cuenca 6,Buses integrados,1096954
+2016-04-01,2016,4,Cuenca 7,Buses integrados,368374
+2016-04-01,2016,4,Línea A,Metro,14053004
+2016-04-01,2016,4,Línea B,Metro,2443754
+2016-04-01,2016,4,Línea H,Metrocable,0
+2016-04-01,2016,4,Línea J,Metrocable,388801
+2016-04-01,2016,4,Línea K,Metrocable,576172
+2016-04-01,2016,4,Línea L (Arví),Metrocable,57117
+2016-04-01,2016,4,Línea 1 de buses,Metroplús,2057234
+2016-04-01,2016,4,Línea 2 de buses,Metroplús,342476
+2016-04-01,2016,4,Tranvía de Ayacucho,Tranvía,260741
+2016-05-01,2016,5,Cuenca 3,Buses integrados,546524
+2016-05-01,2016,5,Cuenca 5,Buses integrados,0
+2016-05-01,2016,5,Cuenca 6,Buses integrados,1054035
+2016-05-01,2016,5,Cuenca 7,Buses integrados,374641
+2016-05-01,2016,5,Línea A,Metro,14727180
+2016-05-01,2016,5,Línea B,Metro,2556056
+2016-05-01,2016,5,Línea H,Metrocable,0
+2016-05-01,2016,5,Línea J,Metrocable,409190
+2016-05-01,2016,5,Línea K,Metrocable,553311
+2016-05-01,2016,5,Línea L (Arví),Metrocable,60007
+2016-05-01,2016,5,Línea 1 de buses,Metroplús,1933563
+2016-05-01,2016,5,Línea 2 de buses,Metroplús,327785
+2016-05-01,2016,5,Tranvía de Ayacucho,Tranvía,318439
+2016-06-01,2016,6,Cuenca 3,Buses integrados,516141
+2016-06-01,2016,6,Cuenca 5,Buses integrados,0
+2016-06-01,2016,6,Cuenca 6,Buses integrados,1032966
+2016-06-01,2016,6,Cuenca 7,Buses integrados,361047
+2016-06-01,2016,6,Línea A,Metro,14478151
+2016-06-01,2016,6,Línea B,Metro,2490730
+2016-06-01,2016,6,Línea H,Metrocable,0
+2016-06-01,2016,6,Línea J,Metrocable,263108
+2016-06-01,2016,6,Línea K,Metrocable,519581
+2016-06-01,2016,6,Línea L (Arví),Metrocable,88120
+2016-06-01,2016,6,Línea 1 de buses,Metroplús,1822202
+2016-06-01,2016,6,Línea 2 de buses,Metroplús,320279
+2016-06-01,2016,6,Tranvía de Ayacucho,Tranvía,335764
+2016-07-01,2016,7,Cuenca 3,Buses integrados,533254
+2016-07-01,2016,7,Cuenca 5,Buses integrados,0
+2016-07-01,2016,7,Cuenca 6,Buses integrados,1015339
+2016-07-01,2016,7,Cuenca 7,Buses integrados,351112
+2016-07-01,2016,7,Línea A,Metro,14333243
+2016-07-01,2016,7,Línea B,Metro,2479336
+2016-07-01,2016,7,Línea H,Metrocable,0
+2016-07-01,2016,7,Línea J,Metrocable,404220
+2016-07-01,2016,7,Línea K,Metrocable,642948
+2016-07-01,2016,7,Línea L (Arví),Metrocable,110596
+2016-07-01,2016,7,Línea 1 de buses,Metroplús,1825935
+2016-07-01,2016,7,Línea 2 de buses,Metroplús,316855
+2016-07-01,2016,7,Tranvía de Ayacucho,Tranvía,375954
+2016-08-01,2016,8,Cuenca 3,Buses integrados,598073
+2016-08-01,2016,8,Cuenca 5,Buses integrados,0
+2016-08-01,2016,8,Cuenca 6,Buses integrados,1111041
+2016-08-01,2016,8,Cuenca 7,Buses integrados,393626
+2016-08-01,2016,8,Línea A,Metro,15599692
+2016-08-01,2016,8,Línea B,Metro,2734621
+2016-08-01,2016,8,Línea H,Metrocable,0
+2016-08-01,2016,8,Línea J,Metrocable,424344
+2016-08-01,2016,8,Línea K,Metrocable,649181
+2016-08-01,2016,8,Línea L (Arví),Metrocable,90077
+2016-08-01,2016,8,Línea 1 de buses,Metroplús,2102085
+2016-08-01,2016,8,Línea 2 de buses,Metroplús,347482
+2016-08-01,2016,8,Tranvía de Ayacucho,Tranvía,480355
+2016-09-01,2016,9,Cuenca 3,Buses integrados,592336
+2016-09-01,2016,9,Cuenca 5,Buses integrados,0
+2016-09-01,2016,9,Cuenca 6,Buses integrados,1109726
+2016-09-01,2016,9,Cuenca 7,Buses integrados,394334
+2016-09-01,2016,9,Línea A,Metro,15426388
+2016-09-01,2016,9,Línea B,Metro,2651233
+2016-09-01,2016,9,Línea H,Metrocable,0
+2016-09-01,2016,9,Línea J,Metrocable,424451
+2016-09-01,2016,9,Línea K,Metrocable,629031
+2016-09-01,2016,9,Línea L (Arví),Metrocable,59968
+2016-09-01,2016,9,Línea 1 de buses,Metroplús,2049751
+2016-09-01,2016,9,Línea 2 de buses,Metroplús,345948
+2016-09-01,2016,9,Tranvía de Ayacucho,Tranvía,419035
+2016-10-01,2016,10,Cuenca 3,Buses integrados,589609
+2016-10-01,2016,10,Cuenca 5,Buses integrados,0
+2016-10-01,2016,10,Cuenca 6,Buses integrados,1103095
+2016-10-01,2016,10,Cuenca 7,Buses integrados,379217
+2016-10-01,2016,10,Línea A,Metro,15215438
+2016-10-01,2016,10,Línea B,Metro,2624743
+2016-10-01,2016,10,Línea H,Metrocable,0
+2016-10-01,2016,10,Línea J,Metrocable,422982
+2016-10-01,2016,10,Línea K,Metrocable,637260
+2016-10-01,2016,10,Línea L (Arví),Metrocable,77622
+2016-10-01,2016,10,Línea 1 de buses,Metroplús,2059090
+2016-10-01,2016,10,Línea 2 de buses,Metroplús,338737
+2016-10-01,2016,10,Tranvía de Ayacucho,Tranvía,434404
+2016-11-01,2016,11,Cuenca 3,Buses integrados,563576
+2016-11-01,2016,11,Cuenca 5,Buses integrados,0
+2016-11-01,2016,11,Cuenca 6,Buses integrados,1050024
+2016-11-01,2016,11,Cuenca 7,Buses integrados,378563
+2016-11-01,2016,11,Línea A,Metro,15194187
+2016-11-01,2016,11,Línea B,Metro,2595602
+2016-11-01,2016,11,Línea H,Metrocable,0
+2016-11-01,2016,11,Línea J,Metrocable,409257
+2016-11-01,2016,11,Línea K,Metrocable,613028
+2016-11-01,2016,11,Línea L (Arví),Metrocable,68126
+2016-11-01,2016,11,Línea 1 de buses,Metroplús,1996823
+2016-11-01,2016,11,Línea 2 de buses,Metroplús,328415
+2016-11-01,2016,11,Tranvía de Ayacucho,Tranvía,413092
+2016-12-01,2016,12,Cuenca 3,Buses integrados,540908
+2016-12-01,2016,12,Cuenca 5,Buses integrados,24687
+2016-12-01,2016,12,Cuenca 6,Buses integrados,983874
+2016-12-01,2016,12,Cuenca 7,Buses integrados,364853
+2016-12-01,2016,12,Línea A,Metro,15993181
+2016-12-01,2016,12,Línea B,Metro,2535013
+2016-12-01,2016,12,Línea H,Metrocable,19264
+2016-12-01,2016,12,Línea J,Metrocable,446320
+2016-12-01,2016,12,Línea K,Metrocable,698888
+2016-12-01,2016,12,Línea L (Arví),Metrocable,114172
+2016-12-01,2016,12,Línea 1 de buses,Metroplús,1929735
+2016-12-01,2016,12,Línea 2 de buses,Metroplús,335095
+2016-12-01,2016,12,Tranvía de Ayacucho,Tranvía,514277
+2017-01-01,2017,1,Cuenca 3,Buses integrados,514763
+2017-01-01,2017,1,Cuenca 5,Buses integrados,322651
+2017-01-01,2017,1,Cuenca 6,Buses integrados,928880
+2017-01-01,2017,1,Cuenca 7,Buses integrados,346994
+2017-01-01,2017,1,Línea A,Metro,13569290
+2017-01-01,2017,1,Línea B,Metro,2318271
+2017-01-01,2017,1,Línea H,Metrocable,46440
+2017-01-01,2017,1,Línea J,Metrocable,404560
+2017-01-01,2017,1,Línea K,Metrocable,650615
+2017-01-01,2017,1,Línea L (Arví),Metrocable,136987
+2017-01-01,2017,1,Línea 1 de buses,Metroplús,1790749
+2017-01-01,2017,1,Línea 2 de buses,Metroplús,307244
+2017-01-01,2017,1,Tranvía de Ayacucho,Tranvía,494617
+2017-02-01,2017,2,Cuenca 3,Buses integrados,556025
+2017-02-01,2017,2,Cuenca 5,Buses integrados,392490
+2017-02-01,2017,2,Cuenca 6,Buses integrados,971089
+2017-02-01,2017,2,Cuenca 7,Buses integrados,374338
+2017-02-01,2017,2,Cuenca 9,Buses integrados,3626
+2017-02-01,2017,2,Línea A,Metro,14024137
+2017-02-01,2017,2,Línea B,Metro,2471705
+2017-02-01,2017,2,Línea H,Metrocable,48114
+2017-02-01,2017,2,Línea J,Metrocable,395913
+2017-02-01,2017,2,Línea K,Metrocable,596335
+2017-02-01,2017,2,Línea L (Arví),Metrocable,69299
+2017-02-01,2017,2,Línea 1 de buses,Metroplús,1986739
+2017-02-01,2017,2,Línea 2 de buses,Metroplús,330672
+2017-02-01,2017,2,Tranvía de Ayacucho,Tranvía,512615
+2017-03-01,2017,3,Cuenca 3,Buses integrados,628027
+2017-03-01,2017,3,Cuenca 5,Buses integrados,443032
+2017-03-01,2017,3,Cuenca 6,Buses integrados,1086153
+2017-03-01,2017,3,Cuenca 7,Buses integrados,421567
+2017-03-01,2017,3,Cuenca 9,Buses integrados,135997
+2017-03-01,2017,3,Línea A,Metro,15612156
+2017-03-01,2017,3,Línea B,Metro,2789789
+2017-03-01,2017,3,Línea H,Metrocable,55608
+2017-03-01,2017,3,Línea J,Metrocable,438403
+2017-03-01,2017,3,Línea K,Metrocable,644832
+2017-03-01,2017,3,Línea L (Arví),Metrocable,64399
+2017-03-01,2017,3,Línea 1 de buses,Metroplús,2206436
+2017-03-01,2017,3,Línea 2 de buses,Metroplús,364736
+2017-03-01,2017,3,Tranvía de Ayacucho,Tranvía,585961
+2017-04-01,2017,4,Cuenca 3,Buses integrados,547506
+2017-04-01,2017,4,Cuenca 5,Buses integrados,361635
+2017-04-01,2017,4,Cuenca 6,Buses integrados,956458
+2017-04-01,2017,4,Cuenca 7,Buses integrados,359731
+2017-04-01,2017,4,Cuenca 9,Buses integrados,115016
+2017-04-01,2017,4,Línea A,Metro,13629656
+2017-04-01,2017,4,Línea B,Metro,2438616
+2017-04-01,2017,4,Línea H,Metrocable,50716
+2017-04-01,2017,4,Línea J,Metrocable,402992
+2017-04-01,2017,4,Línea K,Metrocable,603523
+2017-04-01,2017,4,Línea L (Arví),Metrocable,88273
+2017-04-01,2017,4,Línea 1 de buses,Metroplús,1890173
+2017-04-01,2017,4,Línea 2 de buses,Metroplús,308637
+2017-04-01,2017,4,Tranvía de Ayacucho,Tranvía,538026
+2017-05-01,2017,5,Cuenca 3,Buses integrados,603701
+2017-05-01,2017,5,Cuenca 5,Buses integrados,412375
+2017-05-01,2017,5,Cuenca 6,Buses integrados,1049286
+2017-05-01,2017,5,Cuenca 7,Buses integrados,401992
+2017-05-01,2017,5,Cuenca 9,Buses integrados,126624
+2017-05-01,2017,5,Línea A,Metro,15019385
+2017-05-01,2017,5,Línea B,Metro,2691378
+2017-05-01,2017,5,Línea H,Metrocable,55940
+2017-05-01,2017,5,Línea J,Metrocable,443882
+2017-05-01,2017,5,Línea K,Metrocable,634131
+2017-05-01,2017,5,Línea L (Arví),Metrocable,64428
+2017-05-01,2017,5,Línea 1 de buses,Metroplús,2076335
+2017-05-01,2017,5,Línea 2 de buses,Metroplús,328704
+2017-05-01,2017,5,Tranvía de Ayacucho,Tranvía,586741
+2017-06-01,2017,6,Cuenca 3,Buses integrados,553843
+2017-06-01,2017,6,Cuenca 5,Buses integrados,368403
+2017-06-01,2017,6,Cuenca 6,Buses integrados,1006398
+2017-06-01,2017,6,Cuenca 7,Buses integrados,369761
+2017-06-01,2017,6,Cuenca 9,Buses integrados,113814
+2017-06-01,2017,6,Línea A,Metro,14026337
+2017-06-01,2017,6,Línea B,Metro,2473849
+2017-06-01,2017,6,Línea H,Metrocable,54393
+2017-06-01,2017,6,Línea J,Metrocable,409670
+2017-06-01,2017,6,Línea K,Metrocable,394217
+2017-06-01,2017,6,Línea L (Arví),Metrocable,59560
+2017-06-01,2017,6,Línea 1 de buses,Metroplús,1864499
+2017-06-01,2017,6,Línea 2 de buses,Metroplús,312754
+2017-06-01,2017,6,Tranvía de Ayacucho,Tranvía,550894
+2017-07-01,2017,7,Cuenca 3,Buses integrados,594672
+2017-07-01,2017,7,Cuenca 5,Buses integrados,370419
+2017-07-01,2017,7,Cuenca 6,Buses integrados,1028059
+2017-07-01,2017,7,Cuenca 7,Buses integrados,375266
+2017-07-01,2017,7,Cuenca 9,Buses integrados,112818
+2017-07-01,2017,7,Línea A,Metro,14278459
+2017-07-01,2017,7,Línea B,Metro,2593310
+2017-07-01,2017,7,Línea H,Metrocable,0
+2017-07-01,2017,7,Línea J,Metrocable,307972
+2017-07-01,2017,7,Línea K,Metrocable,630026
+2017-07-01,2017,7,Línea L (Arví),Metrocable,103621
+2017-07-01,2017,7,Línea 1 de buses,Metroplús,1920054
+2017-07-01,2017,7,Línea 2 de buses,Metroplús,317948
+2017-07-01,2017,7,Tranvía de Ayacucho,Tranvía,581525
+2017-08-01,2017,8,Cuenca 3,Buses integrados,650271
+2017-08-01,2017,8,Cuenca 5,Buses integrados,426122
+2017-08-01,2017,8,Cuenca 6,Buses integrados,1107986
+2017-08-01,2017,8,Cuenca 7,Buses integrados,408586
+2017-08-01,2017,8,Cuenca 9,Buses integrados,127627
+2017-08-01,2017,8,Línea A,Metro,15590911
+2017-08-01,2017,8,Línea B,Metro,2822260
+2017-08-01,2017,8,Línea H,Metrocable,60882
+2017-08-01,2017,8,Línea J,Metrocable,441147
+2017-08-01,2017,8,Línea K,Metrocable,648320
+2017-08-01,2017,8,Línea L (Arví),Metrocable,92092
+2017-08-01,2017,8,Línea 1 de buses,Metroplús,2169768
+2017-08-01,2017,8,Línea 2 de buses,Metroplús,339521
+2017-08-01,2017,8,Tranvía de Ayacucho,Tranvía,662777
+2017-09-01,2017,9,Cuenca 3,Buses integrados,629842
+2017-09-01,2017,9,Cuenca 5,Buses integrados,424417
+2017-09-01,2017,9,Cuenca 6,Buses integrados,1097723
+2017-09-01,2017,9,Cuenca 7,Buses integrados,405479
+2017-09-01,2017,9,Cuenca 9,Buses integrados,127577
+2017-09-01,2017,9,Línea A,Metro,15403265
+2017-09-01,2017,9,Línea B,Metro,2769498
+2017-09-01,2017,9,Línea H,Metrocable,60699
+2017-09-01,2017,9,Línea J,Metrocable,443323
+2017-09-01,2017,9,Línea K,Metrocable,634354
+2017-09-01,2017,9,Línea L (Arví),Metrocable,59358
+2017-09-01,2017,9,Línea 1 de buses,Metroplús,2113366
+2017-09-01,2017,9,Línea 2 de buses,Metroplús,334044
+2017-09-01,2017,9,Tranvía de Ayacucho,Tranvía,654798
+2017-10-01,2017,10,Cuenca 3,Buses integrados,642348
+2017-10-01,2017,10,Cuenca 5,Buses integrados,424048
+2017-10-01,2017,10,Cuenca 6,Buses integrados,1092715
+2017-10-01,2017,10,Cuenca 7,Buses integrados,406003
+2017-10-01,2017,10,Cuenca 9,Buses integrados,129066
+2017-10-01,2017,10,Línea A,Metro,15567420
+2017-10-01,2017,10,Línea B,Metro,2794918
+2017-10-01,2017,10,Línea H,Metrocable,61217
+2017-10-01,2017,10,Línea J,Metrocable,443270
+2017-10-01,2017,10,Línea K,Metrocable,642659
+2017-10-01,2017,10,Línea L (Arví),Metrocable,72443
+2017-10-01,2017,10,Línea 1 de buses,Metroplús,2119555
+2017-10-01,2017,10,Línea 2 de buses,Metroplús,336269
+2017-10-01,2017,10,Tranvía de Ayacucho,Tranvía,669999
+2017-11-01,2017,11,Cuenca 3,Buses integrados,615586
+2017-11-01,2017,11,Cuenca 5,Buses integrados,413201
+2017-11-01,2017,11,Cuenca 6,Buses integrados,1036227
+2017-11-01,2017,11,Cuenca 7,Buses integrados,399708
+2017-11-01,2017,11,Cuenca 9,Buses integrados,126932
+2017-11-01,2017,11,Línea A,Metro,14791658
+2017-11-01,2017,11,Línea B,Metro,2703267
+2017-11-01,2017,11,Línea H,Metrocable,59289
+2017-11-01,2017,11,Línea J,Metrocable,432012
+2017-11-01,2017,11,Línea K,Metrocable,636745
+2017-11-01,2017,11,Línea L (Arví),Metrocable,74700
+2017-11-01,2017,11,Línea 1 de buses,Metroplús,2046099
+2017-11-01,2017,11,Línea 2 de buses,Metroplús,329126
+2017-11-01,2017,11,Tranvía de Ayacucho,Tranvía,674946
+2017-12-01,2017,12,Cuenca 3,Buses integrados,570515
+2017-12-01,2017,12,Cuenca 5,Buses integrados,358781
+2017-12-01,2017,12,Cuenca 6,Buses integrados,954275
+2017-12-01,2017,12,Cuenca 7,Buses integrados,375026
+2017-12-01,2017,12,Cuenca 9,Buses integrados,113086
+2017-12-01,2017,12,Línea A,Metro,15265404
+2017-12-01,2017,12,Línea B,Metro,2474290
+2017-12-01,2017,12,Línea H,Metrocable,63793
+2017-12-01,2017,12,Línea J,Metrocable,442552
+2017-12-01,2017,12,Línea K,Metrocable,709528
+2017-12-01,2017,12,Línea L (Arví),Metrocable,117470
+2017-12-01,2017,12,Línea 1 de buses,Metroplús,1938156
+2017-12-01,2017,12,Línea 2 de buses,Metroplús,321518
+2017-12-01,2017,12,Tranvía de Ayacucho,Tranvía,695828
+2018-01-01,2018,1,Cuenca 3,Buses integrados,554229
+2018-01-01,2018,1,Cuenca 5,Buses integrados,366202
+2018-01-01,2018,1,Cuenca 6,Buses integrados,956004
+2018-01-01,2018,1,Cuenca 7,Buses integrados,356622
+2018-01-01,2018,1,Cuenca 9,Buses integrados,107738
+2018-01-01,2018,1,Línea A,Metro,13502214
+2018-01-01,2018,1,Línea B,Metro,2169943
+2018-01-01,2018,1,Línea H,Metrocable,47162
+2018-01-01,2018,1,Línea J,Metrocable,414478
+2018-01-01,2018,1,Línea K,Metrocable,651480
+2018-01-01,2018,1,Línea L (Arví),Metrocable,130621
+2018-01-01,2018,1,Línea 1 de buses,Metroplús,1831822
+2018-01-01,2018,1,Línea 2 de buses,Metroplús,303527
+2018-01-01,2018,1,Tranvía de Ayacucho,Tranvía,639973
+2018-02-01,2018,2,Cuenca 3,Buses integrados,608434
+2018-02-01,2018,2,Cuenca 5,Buses integrados,392098
+2018-02-01,2018,2,Cuenca 6,Buses integrados,1024141
+2018-02-01,2018,2,Cuenca 7,Buses integrados,404533
+2018-02-01,2018,2,Cuenca 9,Buses integrados,121186
+2018-02-01,2018,2,Línea A,Metro,13676859
+2018-02-01,2018,2,Línea B,Metro,2328886
+2018-02-01,2018,2,Línea H,Metrocable,55351
+2018-02-01,2018,2,Línea J,Metrocable,416493
+2018-02-01,2018,2,Línea K,Metrocable,603168
+2018-02-01,2018,2,Línea L (Arví),Metrocable,67335
+2018-02-01,2018,2,Línea 1 de buses,Metroplús,2054638
+2018-02-01,2018,2,Línea 2 de buses,Metroplús,326004
+2018-02-01,2018,2,Tranvía de Ayacucho,Tranvía,676413
+2018-03-01,2018,3,Cuenca 3,Buses integrados,627069
+2018-03-01,2018,3,Cuenca 5,Buses integrados,403962
+2018-03-01,2018,3,Cuenca 6,Buses integrados,1075525
+2018-03-01,2018,3,Cuenca 7,Buses integrados,395625
+2018-03-01,2018,3,Cuenca 9,Buses integrados,122185
+2018-03-01,2018,3,Línea A,Metro,14136660
+2018-03-01,2018,3,Línea B,Metro,2357619
+2018-03-01,2018,3,Línea H,Metrocable,60052
+2018-03-01,2018,3,Línea J,Metrocable,433843
+2018-03-01,2018,3,Línea K,Metrocable,642933
+2018-03-01,2018,3,Línea L (Arví),Metrocable,102878
+2018-03-01,2018,3,Línea 1 de buses,Metroplús,2081501
+2018-03-01,2018,3,Línea 2 de buses,Metroplús,330756
+2018-03-01,2018,3,Tranvía de Ayacucho,Tranvía,702173
+2018-04-01,2018,4,Cuenca 3,Buses integrados,646902
+2018-04-01,2018,4,Cuenca 5,Buses integrados,439296
+2018-04-01,2018,4,Cuenca 6,Buses integrados,1109478
+2018-04-01,2018,4,Cuenca 7,Buses integrados,415014
+2018-04-01,2018,4,Cuenca 9,Buses integrados,131685
+2018-04-01,2018,4,Línea A,Metro,14721662
+2018-04-01,2018,4,Línea B,Metro,2471310
+2018-04-01,2018,4,Línea H,Metrocable,60478
+2018-04-01,2018,4,Línea J,Metrocable,436965
+2018-04-01,2018,4,Línea K,Metrocable,627610
+2018-04-01,2018,4,Línea L (Arví),Metrocable,62698
+2018-04-01,2018,4,Línea 1 de buses,Metroplús,2138519
+2018-04-01,2018,4,Línea 2 de buses,Metroplús,336914
+2018-04-01,2018,4,Tranvía de Ayacucho,Tranvía,721761
+2018-05-01,2018,5,Cuenca 3,Buses integrados,650703
+2018-05-01,2018,5,Cuenca 5,Buses integrados,437453
+2018-05-01,2018,5,Cuenca 6,Buses integrados,1172990
+2018-05-01,2018,5,Cuenca 7,Buses integrados,410423
+2018-05-01,2018,5,Cuenca 9,Buses integrados,131307
+2018-05-01,2018,5,Línea A,Metro,14200846
+2018-05-01,2018,5,Línea B,Metro,2262275
+2018-05-01,2018,5,Línea H,Metrocable,60034
+2018-05-01,2018,5,Línea J,Metrocable,413945
+2018-05-01,2018,5,Línea K,Metrocable,626916
+2018-05-01,2018,5,Línea L (Arví),Metrocable,60911
+2018-05-01,2018,5,Línea 1 de buses,Metroplús,2185949
+2018-05-01,2018,5,Línea 2 de buses,Metroplús,345774
+2018-05-01,2018,5,Tranvía de Ayacucho,Tranvía,740367
+2018-06-01,2018,6,Cuenca 3,Buses integrados,576915
+2018-06-01,2018,6,Cuenca 5,Buses integrados,393387
+2018-06-01,2018,6,Cuenca 6,Buses integrados,1086920
+2018-06-01,2018,6,Cuenca 7,Buses integrados,387588
+2018-06-01,2018,6,Cuenca 9,Buses integrados,114984
+2018-06-01,2018,6,Línea A,Metro,13422736
+2018-06-01,2018,6,Línea B,Metro,2026020
+2018-06-01,2018,6,Línea H,Metrocable,58419
+2018-06-01,2018,6,Línea J,Metrocable,380210
+2018-06-01,2018,6,Línea K,Metrocable,637178
+2018-06-01,2018,6,Línea L (Arví),Metrocable,101388
+2018-06-01,2018,6,Línea 1 de buses,Metroplús,1937280
+2018-06-01,2018,6,Línea 2 de buses,Metroplús,318859
+2018-06-01,2018,6,Tranvía de Ayacucho,Tranvía,677513
+2018-07-01,2018,7,Cuenca 3,Buses integrados,613271
+2018-07-01,2018,7,Cuenca 5,Buses integrados,410755
+2018-07-01,2018,7,Cuenca 6,Buses integrados,1177945
+2018-07-01,2018,7,Cuenca 7,Buses integrados,403355
+2018-07-01,2018,7,Cuenca 9,Buses integrados,118299
+2018-07-01,2018,7,Línea A,Metro,13995720
+2018-07-01,2018,7,Línea B,Metro,2099949
+2018-07-01,2018,7,Línea H,Metrocable,51194
+2018-07-01,2018,7,Línea J,Metrocable,335819
+2018-07-01,2018,7,Línea K,Metrocable,491158
+2018-07-01,2018,7,Línea L (Arví),Metrocable,82376
+2018-07-01,2018,7,Línea 1 de buses,Metroplús,2001024
+2018-07-01,2018,7,Línea 2 de buses,Metroplús,328116
+2018-07-01,2018,7,Tranvía de Ayacucho,Tranvía,712798
+2018-08-01,2018,8,Cuenca 3,Buses integrados,663026
+2018-08-01,2018,8,Cuenca 5,Buses integrados,466078
+2018-08-01,2018,8,Cuenca 6,Buses integrados,1250636
+2018-08-01,2018,8,Cuenca 7,Buses integrados,444232
+2018-08-01,2018,8,Cuenca 9,Buses integrados,134286
+2018-08-01,2018,8,Línea A,Metro,15313256
+2018-08-01,2018,8,Línea B,Metro,2363588
+2018-08-01,2018,8,Línea H,Metrocable,63135
+2018-08-01,2018,8,Línea J,Metrocable,426037
+2018-08-01,2018,8,Línea K,Metrocable,680371
+2018-08-01,2018,8,Línea L (Arví),Metrocable,100586
+2018-08-01,2018,8,Línea 1 de buses,Metroplús,2215879
+2018-08-01,2018,8,Línea 2 de buses,Metroplús,351291
+2018-08-01,2018,8,Tranvía de Ayacucho,Tranvía,812621
+2018-09-01,2018,9,Cuenca 3,Buses integrados,645453
+2018-09-01,2018,9,Cuenca 5,Buses integrados,457438
+2018-09-01,2018,9,Cuenca 6,Buses integrados,1250405
+2018-09-01,2018,9,Cuenca 7,Buses integrados,440925
+2018-09-01,2018,9,Cuenca 9,Buses integrados,134863
+2018-09-01,2018,9,Línea A,Metro,14099240
+2018-09-01,2018,9,Línea B,Metro,2249250
+2018-09-01,2018,9,Línea H,Metrocable,62611
+2018-09-01,2018,9,Línea J,Metrocable,415097
+2018-09-01,2018,9,Línea K,Metrocable,656946
+2018-09-01,2018,9,Línea L (Arví),Metrocable,67901
+2018-09-01,2018,9,Línea 1 de buses,Metroplús,2153143
+2018-09-01,2018,9,Línea 2 de buses,Metroplús,344823
+2018-09-01,2018,9,Tranvía de Ayacucho,Tranvía,791818
+2018-10-01,2018,10,Cuenca 3,Buses integrados,670285
+2018-10-01,2018,10,Cuenca 5,Buses integrados,485386
+2018-10-01,2018,10,Cuenca 6,Buses integrados,1304837
+2018-10-01,2018,10,Cuenca 7,Buses integrados,465653
+2018-10-01,2018,10,Cuenca 9,Buses integrados,145005
+2018-10-01,2018,10,Línea A,Metro,14042117
+2018-10-01,2018,10,Línea B,Metro,2340270
+2018-10-01,2018,10,Línea H,Metrocable,65527
+2018-10-01,2018,10,Línea J,Metrocable,428801
+2018-10-01,2018,10,Línea K,Metrocable,667959
+2018-10-01,2018,10,Línea L (Arví),Metrocable,69740
+2018-10-01,2018,10,Línea 1 de buses,Metroplús,2243401
+2018-10-01,2018,10,Línea 2 de buses,Metroplús,358549
+2018-10-01,2018,10,Tranvía de Ayacucho,Tranvía,828743
+2018-11-01,2018,11,Cuenca 3,Buses integrados,616971
+2018-11-01,2018,11,Cuenca 5,Buses integrados,451328
+2018-11-01,2018,11,Cuenca 6,Buses integrados,1220185
+2018-11-01,2018,11,Cuenca 7,Buses integrados,440482
+2018-11-01,2018,11,Cuenca 9,Buses integrados,139483
+2018-11-01,2018,11,Línea A,Metro,13431128
+2018-11-01,2018,11,Línea B,Metro,2208532
+2018-11-01,2018,11,Línea H,Metrocable,60908
+2018-11-01,2018,11,Línea J,Metrocable,403901
+2018-11-01,2018,11,Línea K,Metrocable,642780
+2018-11-01,2018,11,Línea L (Arví),Metrocable,69625
+2018-11-01,2018,11,Línea 1 de buses,Metroplús,2074972
+2018-11-01,2018,11,Línea 2 de buses,Metroplús,328937
+2018-11-01,2018,11,Tranvía de Ayacucho,Tranvía,773411
+2018-12-01,2018,12,Cuenca 3,Buses integrados,579800
+2018-12-01,2018,12,Cuenca 5,Buses integrados,400910
+2018-12-01,2018,12,Cuenca 6,Buses integrados,1127420
+2018-12-01,2018,12,Cuenca 7,Buses integrados,420576
+2018-12-01,2018,12,Cuenca 9,Buses integrados,128428
+2018-12-01,2018,12,Línea A,Metro,14210329
+2018-12-01,2018,12,Línea B,Metro,2150654
+2018-12-01,2018,12,Línea H,Metrocable,65529
+2018-12-01,2018,12,Línea J,Metrocable,427233
+2018-12-01,2018,12,Línea K,Metrocable,713998
+2018-12-01,2018,12,Línea L (Arví),Metrocable,115419
+2018-12-01,2018,12,Línea 1 de buses,Metroplús,1987039
+2018-12-01,2018,12,Línea 2 de buses,Metroplús,328408
+2018-12-01,2018,12,Tranvía de Ayacucho,Tranvía,771696
+2019-01-01,2019,1,Cuenca 3,Buses integrados,598896
+2019-01-01,2019,1,Cuenca 5,Buses integrados,399409
+2019-01-01,2019,1,Cuenca 6,Buses integrados,1107675
+2019-01-01,2019,1,Cuenca 7,Buses integrados,408274
+2019-01-01,2019,1,Cuenca 9,Buses integrados,121399
+2019-01-01,2019,1,Línea A,Metro,12535604
+2019-01-01,2019,1,Línea B,Metro,1998443
+2019-01-01,2019,1,Línea H,Metrocable,60569
+2019-01-01,2019,1,Línea J,Metrocable,394977
+2019-01-01,2019,1,Línea K,Metrocable,661502
+2019-01-01,2019,1,Línea L (Arví),Metrocable,127279
+2019-01-01,2019,1,Línea 1 de buses,Metroplús,1869841
+2019-01-01,2019,1,Línea 2 de buses,Metroplús,316079
+2019-01-01,2019,1,Tranvía de Ayacucho,Tranvía,706097
+2019-02-01,2019,2,Cuenca 3,Buses integrados,655442
+2019-02-01,2019,2,Cuenca 5,Buses integrados,469413
+2019-02-01,2019,2,Cuenca 6,Buses integrados,1191929
+2019-02-01,2019,2,Cuenca 7,Buses integrados,432538
+2019-02-01,2019,2,Cuenca 9,Buses integrados,140711
+2019-02-01,2019,2,Línea A,Metro,12778251
+2019-02-01,2019,2,Línea B,Metro,2172629
+2019-02-01,2019,2,Línea H,Metrocable,60464
+2019-02-01,2019,2,Línea J,Metrocable,391772
+2019-02-01,2019,2,Línea K,Metrocable,612649
+2019-02-01,2019,2,Línea L (Arví),Metrocable,68224
+2019-02-01,2019,2,Línea 1 de buses,Metroplús,2028906
+2019-02-01,2019,2,Línea 2 de buses,Metroplús,330118
+2019-02-01,2019,2,Tranvía de Ayacucho,Tranvía,774314
+2019-03-01,2019,3,Cuenca 3,Buses integrados,730587
+2019-03-01,2019,3,Cuenca 5,Buses integrados,520615
+2019-03-01,2019,3,Cuenca 6,Buses integrados,1307247
+2019-03-01,2019,3,Cuenca 7,Buses integrados,475901
+2019-03-01,2019,3,Cuenca 9,Buses integrados,153693
+2019-03-01,2019,3,Línea A,Metro,13932274
+2019-03-01,2019,3,Línea B,Metro,2349728
+2019-03-01,2019,3,Línea H,Metrocable,66372
+2019-03-01,2019,3,Línea J,Metrocable,435791
+2019-03-01,2019,3,Línea K,Metrocable,678132
+2019-03-01,2019,3,Línea L (Arví),Metrocable,78614
+2019-03-01,2019,3,Línea 1 de buses,Metroplús,2213755
+2019-03-01,2019,3,Línea 2 de buses,Metroplús,361928
+2019-03-01,2019,3,Tranvía de Ayacucho,Tranvía,879642
+2019-04-01,2019,4,Cuenca 3,Buses integrados,655953
+2019-04-01,2019,4,Cuenca 5,Buses integrados,465206
+2019-04-01,2019,4,Cuenca 6,Buses integrados,1222669
+2019-04-01,2019,4,Cuenca 7,Buses integrados,440079
+2019-04-01,2019,4,Cuenca 9,Buses integrados,138306
+2019-04-01,2019,4,Línea A,Metro,12871922
+2019-04-01,2019,4,Línea B,Metro,2141433
+2019-04-01,2019,4,Línea H,Metrocable,61057
+2019-04-01,2019,4,Línea J,Metrocable,317949
+2019-04-01,2019,4,Línea K,Metrocable,637730
+2019-04-01,2019,4,Línea L (Arví),Metrocable,77241
+2019-04-01,2019,4,Línea 1 de buses,Metroplús,1995039
+2019-04-01,2019,4,Línea 2 de buses,Metroplús,332838
+2019-04-01,2019,4,Tranvía de Ayacucho,Tranvía,800858
+2019-05-01,2019,5,Cuenca 3,Buses integrados,708986
+2019-05-01,2019,5,Cuenca 5,Buses integrados,518730
+2019-05-01,2019,5,Cuenca 6,Buses integrados,1357964
+2019-05-01,2019,5,Cuenca 7,Buses integrados,489583
+2019-05-01,2019,5,Cuenca 9,Buses integrados,153124
+2019-05-01,2019,5,Línea A,Metro,13980101
+2019-05-01,2019,5,Línea B,Metro,2313919
+2019-05-01,2019,5,Línea H,Metrocable,67131
+2019-05-01,2019,5,Línea J,Metrocable,424629
+2019-05-01,2019,5,Línea K,Metrocable,680494
+2019-05-01,2019,5,Línea L (Arví),Metrocable,61040
+2019-05-01,2019,5,Línea 1 de buses,Metroplús,2174077
+2019-05-01,2019,5,Línea 2 de buses,Metroplús,356627
+2019-05-01,2019,5,Tranvía de Ayacucho,Tranvía,866239
+2019-06-01,2019,6,Cuenca 3,Buses integrados,606484
+2019-06-01,2019,6,Cuenca 5,Buses integrados,433531
+2019-06-01,2019,6,Cuenca 6,Buses integrados,1293695
+2019-06-01,2019,6,Cuenca 7,Buses integrados,438047
+2019-06-01,2019,6,Cuenca 9,Buses integrados,130079
+2019-06-01,2019,6,Línea A,Metro,12881074
+2019-06-01,2019,6,Línea B,Metro,2042896
+2019-06-01,2019,6,Línea H,Metrocable,57404
+2019-06-01,2019,6,Línea J,Metrocable,407461
+2019-06-01,2019,6,Línea K,Metrocable,376251
+2019-06-01,2019,6,Línea L (Arví),Metrocable,75495
+2019-06-01,2019,6,Línea 1 de buses,Metroplús,1915896
+2019-06-01,2019,6,Línea 2 de buses,Metroplús,316446
+2019-06-01,2019,6,Tranvía de Ayacucho,Tranvía,764567
+2019-07-01,2019,7,Cuenca 3,Buses integrados,703539
+2019-07-01,2019,7,Cuenca 5,Buses integrados,499542
+2019-07-01,2019,7,Cuenca 6,Buses integrados,1330303
+2019-07-01,2019,7,Cuenca 7,Buses integrados,478758
+2019-07-01,2019,7,Cuenca 9,Buses integrados,149476
+2019-07-01,2019,7,Línea A,Metro,14007725
+2019-07-01,2019,7,Línea B,Metro,2268596
+2019-07-01,2019,7,Línea H,Metrocable,67202
+2019-07-01,2019,7,Línea J,Metrocable,433409
+2019-07-01,2019,7,Línea K,Metrocable,681326
+2019-07-01,2019,7,Línea L (Arví),Metrocable,97641
+2019-07-01,2019,7,Línea 1 de buses,Metroplús,2105136
+2019-07-01,2019,7,Línea 2 de buses,Metroplús,343117
+2019-07-01,2019,7,Tranvía de Ayacucho,Tranvía,846734
+2019-08-01,2019,8,Cuenca 3,Buses integrados,716443
+2019-08-01,2019,8,Cuenca 5,Buses integrados,520970
+2019-08-01,2019,8,Cuenca 6,Buses integrados,1361811
+2019-08-01,2019,8,Cuenca 7,Buses integrados,489179
+2019-08-01,2019,8,Cuenca 9,Buses integrados,159700
+2019-08-01,2019,8,Línea A,Metro,14460344
+2019-08-01,2019,8,Línea B,Metro,2447948
+2019-08-01,2019,8,Línea H,Metrocable,68677
+2019-08-01,2019,8,Línea J,Metrocable,450332
+2019-08-01,2019,8,Línea K,Metrocable,692899
+2019-08-01,2019,8,Línea L (Arví),Metrocable,105345
+2019-08-01,2019,8,Línea 1 de buses,Metroplús,2216597
+2019-08-01,2019,8,Línea 2 de buses,Metroplús,353465
+2019-08-01,2019,8,Tranvía de Ayacucho,Tranvía,930999
+2019-09-01,2019,9,Cuenca 3,Buses integrados,710590
+2019-09-01,2019,9,Cuenca 5,Buses integrados,522780
+2019-09-01,2019,9,Cuenca 6,Buses integrados,1359263
+2019-09-01,2019,9,Cuenca 7,Buses integrados,487625
+2019-09-01,2019,9,Cuenca 9,Buses integrados,155447
+2019-09-01,2019,9,Línea A,Metro,14121137
+2019-09-01,2019,9,Línea B,Metro,2333621
+2019-09-01,2019,9,Línea H,Metrocable,67926
+2019-09-01,2019,9,Línea J,Metrocable,432671
+2019-09-01,2019,9,Línea K,Metrocable,668885
+2019-09-01,2019,9,Línea L (Arví),Metrocable,69477
+2019-09-01,2019,9,Línea 1 de buses,Metroplús,2159721
+2019-09-01,2019,9,Línea 2 de buses,Metroplús,334662
+2019-09-01,2019,9,Tranvía de Ayacucho,Tranvía,883643
+2019-10-01,2019,10,Cuenca 3,Buses integrados,736049
+2019-10-01,2019,10,Cuenca 5,Buses integrados,533211
+2019-10-01,2019,10,Cuenca 6,Buses integrados,1431034
+2019-10-01,2019,10,Cuenca 7,Buses integrados,507404
+2019-10-01,2019,10,Cuenca 9,Buses integrados,155895
+2019-10-01,2019,10,Línea A,Metro,14711551
+2019-10-01,2019,10,Línea B,Metro,2418604
+2019-10-01,2019,10,Línea H,Metrocable,70186
+2019-10-01,2019,10,Línea J,Metrocable,410846
+2019-10-01,2019,10,Línea K,Metrocable,961791
+2019-10-01,2019,10,Línea L (Arví),Metrocable,76791
+2019-10-01,2019,10,Línea 1 de buses,Metroplús,2209837
+2019-10-01,2019,10,Línea 2 de buses,Metroplús,342295
+2019-10-01,2019,10,Tranvía de Ayacucho,Tranvía,903987
+2019-11-01,2019,11,Cuenca 3,Buses integrados,677057
+2019-11-01,2019,11,Cuenca 5,Buses integrados,484235
+2019-11-01,2019,11,Cuenca 6,Buses integrados,1326998
+2019-11-01,2019,11,Cuenca 7,Buses integrados,476637
+2019-11-01,2019,11,Cuenca 9,Buses integrados,147760
+2019-11-01,2019,11,Línea A,Metro,14149823
+2019-11-01,2019,11,Línea B,Metro,2249703
+2019-11-01,2019,11,Línea H,Metrocable,65691
+2019-11-01,2019,11,Línea J,Metrocable,428925
+2019-11-01,2019,11,Línea K,Metrocable,613001
+2019-11-01,2019,11,Línea L (Arví),Metrocable,63968
+2019-11-01,2019,11,Línea 1 de buses,Metroplús,2037698
+2019-11-01,2019,11,Línea 2 de buses,Metroplús,308540
+2019-11-01,2019,11,Tranvía de Ayacucho,Tranvía,831007
+2019-12-01,2019,12,Cuenca 3,Buses integrados,654130
+2019-12-01,2019,12,Cuenca 5,Buses integrados,450564
+2019-12-01,2019,12,Cuenca 6,Buses integrados,1240724
+2019-12-01,2019,12,Cuenca 7,Buses integrados,468957
+2019-12-01,2019,12,Cuenca 9,Buses integrados,140703
+2019-12-01,2019,12,Línea A,Metro,15279189
+2019-12-01,2019,12,Línea B,Metro,2242171
+2019-12-01,2019,12,Línea H,Metrocable,71561
+2019-12-01,2019,12,Línea J,Metrocable,470211
+2019-12-01,2019,12,Línea K,Metrocable,770786
+2019-12-01,2019,12,Línea L (Arví),Metrocable,114433
+2019-12-01,2019,12,Línea 1 de buses,Metroplús,2050861
+2019-12-01,2019,12,Línea 2 de buses,Metroplús,317080
+2019-12-01,2019,12,Tranvía de Ayacucho,Tranvía,848225
+2020-01-01,2020,1,Cuenca 3,Buses integrados,605370
+2020-01-01,2020,1,Cuenca 5,Buses integrados,377639
+2020-01-01,2020,1,Cuenca 6,Buses integrados,1154096
+2020-01-01,2020,1,Cuenca 7,Buses integrados,418345
+2020-01-01,2020,1,Cuenca 9,Buses integrados,118679
+2020-01-01,2020,1,Línea A,Metro,13105213
+2020-01-01,2020,1,Línea B,Metro,2071895
+2020-01-01,2020,1,Línea H,Metrocable,63108
+2020-01-01,2020,1,Línea J,Metrocable,424420
+2020-01-01,2020,1,Línea K,Metrocable,685965
+2020-01-01,2020,1,Línea L (Arví),Metrocable,112473
+2020-01-01,2020,1,Línea 1 de buses,Metroplús,1895223
+2020-01-01,2020,1,Línea 2 de buses,Metroplús,303343
+2020-01-01,2020,1,Tranvía de Ayacucho,Tranvía,760577
+2020-02-01,2020,2,Cuenca 3,Buses integrados,677307
+2020-02-01,2020,2,Cuenca 5,Buses integrados,451067
+2020-02-01,2020,2,Cuenca 6,Buses integrados,1291410
+2020-02-01,2020,2,Cuenca 7,Buses integrados,457476
+2020-02-01,2020,2,Cuenca 9,Buses integrados,135576
+2020-02-01,2020,2,Línea A,Metro,13674939
+2020-02-01,2020,2,Línea B,Metro,2252199
+2020-02-01,2020,2,Línea H,Metrocable,66874
+2020-02-01,2020,2,Línea J,Metrocable,428657
+2020-02-01,2020,2,Línea K,Metrocable,661595
+2020-02-01,2020,2,Línea L (Arví),Metrocable,61772
+2020-02-01,2020,2,Línea 1 de buses,Metroplús,2087168
+2020-02-01,2020,2,Línea 2 de buses,Metroplús,329524
+2020-02-01,2020,2,Tranvía de Ayacucho,Tranvía,867501
+2020-03-01,2020,3,Cuenca 3,Buses integrados,501127
+2020-03-01,2020,3,Cuenca 5,Buses integrados,296370
+2020-03-01,2020,3,Cuenca 6,Buses integrados,967372
+2020-03-01,2020,3,Cuenca 7,Buses integrados,311253
+2020-03-01,2020,3,Cuenca 9,Buses integrados,88217
+2020-03-01,2020,3,Línea A,Metro,9175430
+2020-03-01,2020,3,Línea B,Metro,1452835
+2020-03-01,2020,3,Línea H,Metrocable,49381
+2020-03-01,2020,3,Línea J,Metrocable,309539
+2020-03-01,2020,3,Línea K,Metrocable,463827
+2020-03-01,2020,3,Línea L (Arví),Metrocable,27637
+2020-03-01,2020,3,Línea 1 de buses,Metroplús,1468911
+2020-03-01,2020,3,Línea 2 de buses,Metroplús,232316
+2020-03-01,2020,3,Tranvía de Ayacucho,Tranvía,591925
+2020-04-01,2020,4,Cuenca 3,Buses integrados,137897
+2020-04-01,2020,4,Cuenca 5,Buses integrados,20851
+2020-04-01,2020,4,Cuenca 6,Buses integrados,301966
+2020-04-01,2020,4,Cuenca 7,Buses integrados,57252
+2020-04-01,2020,4,Cuenca 9,Buses integrados,16134
+2020-04-01,2020,4,Línea A,Metro,1971885
+2020-04-01,2020,4,Línea B,Metro,280688
+2020-04-01,2020,4,Línea H,Metrocable,12798
+2020-04-01,2020,4,Línea J,Metrocable,87496
+2020-04-01,2020,4,Línea K,Metrocable,136355
+2020-04-01,2020,4,Línea L (Arví),Metrocable,0
+2020-04-01,2020,4,Línea 1 de buses,Metroplús,364737
+2020-04-01,2020,4,Línea 2 de buses,Metroplús,61572
+2020-04-01,2020,4,Tranvía de Ayacucho,Tranvía,137870
+2020-05-01,2020,5,Cuenca 3,Buses integrados,222174
+2020-05-01,2020,5,Cuenca 5,Buses integrados,66092
+2020-05-01,2020,5,Cuenca 6,Buses integrados,489910
+2020-05-01,2020,5,Cuenca 7,Buses integrados,103007
+2020-05-01,2020,5,Cuenca 9,Buses integrados,30061
+2020-05-01,2020,5,Línea A,Metro,3095025
+2020-05-01,2020,5,Línea B,Metro,441338
+2020-05-01,2020,5,Línea H,Metrocable,19800
+2020-05-01,2020,5,Línea J,Metrocable,132311
+2020-05-01,2020,5,Línea K,Metrocable,182595
+2020-05-01,2020,5,Línea L (Arví),Metrocable,1
+2020-05-01,2020,5,Línea 1 de buses,Metroplús,541983
+2020-05-01,2020,5,Línea 2 de buses,Metroplús,97300
+2020-05-01,2020,5,Tranvía de Ayacucho,Tranvía,194301
+2020-06-01,2020,6,Cuenca 3,Buses integrados,283499
+2020-06-01,2020,6,Cuenca 5,Buses integrados,127852
+2020-06-01,2020,6,Cuenca 6,Buses integrados,600782
+2020-06-01,2020,6,Cuenca 7,Buses integrados,154478
+2020-06-01,2020,6,Cuenca 9,Buses integrados,44923
+2020-06-01,2020,6,Línea A,Metro,4051416
+2020-06-01,2020,6,Línea B,Metro,611205
+2020-06-01,2020,6,Línea H,Metrocable,25829
+2020-06-01,2020,6,Línea J,Metrocable,161293
+2020-06-01,2020,6,Línea K,Metrocable,225826
+2020-06-01,2020,6,Línea L (Arví),Metrocable,0
+2020-06-01,2020,6,Línea 1 de buses,Metroplús,683449
+2020-06-01,2020,6,Línea 2 de buses,Metroplús,136793
+2020-06-01,2020,6,Tranvía de Ayacucho,Tranvía,266035
+2020-07-01,2020,7,Cuenca 3,Buses integrados,273053
+2020-07-01,2020,7,Cuenca 5,Buses integrados,105899
+2020-07-01,2020,7,Cuenca 6,Buses integrados,600152
+2020-07-01,2020,7,Cuenca 7,Buses integrados,141060
+2020-07-01,2020,7,Cuenca 9,Buses integrados,39287
+2020-07-01,2020,7,Línea A,Metro,4025082
+2020-07-01,2020,7,Línea B,Metro,596913
+2020-07-01,2020,7,Línea H,Metrocable,24970
+2020-07-01,2020,7,Línea J,Metrocable,152077
+2020-07-01,2020,7,Línea K,Metrocable,218720
+2020-07-01,2020,7,Línea L (Arví),Metrocable,13
+2020-07-01,2020,7,Línea 1 de buses,Metroplús,666520
+2020-07-01,2020,7,Línea 2 de buses,Metroplús,127221
+2020-07-01,2020,7,Tranvía de Ayacucho,Tranvía,249811
+2020-08-01,2020,8,Cuenca 3,Buses integrados,274067
+2020-08-01,2020,8,Cuenca 5,Buses integrados,109516
+2020-08-01,2020,8,Cuenca 6,Buses integrados,605718
+2020-08-01,2020,8,Cuenca 7,Buses integrados,141745
+2020-08-01,2020,8,Cuenca 9,Buses integrados,40713
+2020-08-01,2020,8,Línea A,Metro,4059474
+2020-08-01,2020,8,Línea B,Metro,600073
+2020-08-01,2020,8,Línea H,Metrocable,24361
+2020-08-01,2020,8,Línea J,Metrocable,145814
+2020-08-01,2020,8,Línea K,Metrocable,218986
+2020-08-01,2020,8,Línea L (Arví),Metrocable,14
+2020-08-01,2020,8,Línea 1 de buses,Metroplús,674007
+2020-08-01,2020,8,Línea 2 de buses,Metroplús,131344
+2020-08-01,2020,8,Tranvía de Ayacucho,Tranvía,254060
+2020-09-01,2020,9,Cuenca 3,Buses integrados,361261
+2020-09-01,2020,9,Cuenca 5,Buses integrados,171376
+2020-09-01,2020,9,Cuenca 6,Buses integrados,781455
+2020-09-01,2020,9,Cuenca 7,Buses integrados,212524
+2020-09-01,2020,9,Cuenca 9,Buses integrados,62220
+2020-09-01,2020,9,Línea A,Metro,6375070
+2020-09-01,2020,9,Línea B,Metro,961590
+2020-09-01,2020,9,Línea H,Metrocable,37311
+2020-09-01,2020,9,Línea J,Metrocable,241853
+2020-09-01,2020,9,Línea K,Metrocable,369133
+2020-09-01,2020,9,Línea L (Arví),Metrocable,15593
+2020-09-01,2020,9,Línea 1 de buses,Metroplús,962652
+2020-09-01,2020,9,Línea 2 de buses,Metroplús,159132
+2020-09-01,2020,9,Tranvía de Ayacucho,Tranvía,368299
+2020-10-01,2020,10,Cuenca 3,Buses integrados,403927
+2020-10-01,2020,10,Cuenca 5,Buses integrados,214937
+2020-10-01,2020,10,Cuenca 6,Buses integrados,890538
+2020-10-01,2020,10,Cuenca 7,Buses integrados,256841
+2020-10-01,2020,10,Cuenca 9,Buses integrados,76996
+2020-10-01,2020,10,Línea A,Metro,7491708
+2020-10-01,2020,10,Línea B,Metro,1125329
+2020-10-01,2020,10,Línea H,Metrocable,37088
+2020-10-01,2020,10,Línea J,Metrocable,258446
+2020-10-01,2020,10,Línea K,Metrocable,414380
+2020-10-01,2020,10,Línea L (Arví),Metrocable,27740
+2020-10-01,2020,10,Línea 1 de buses,Metroplús,1115596
+2020-10-01,2020,10,Línea 2 de buses,Metroplús,186242
+2020-10-01,2020,10,Tranvía de Ayacucho,Tranvía,443911
+2020-11-01,2020,11,Cuenca 3,Buses integrados,403071
+2020-11-01,2020,11,Cuenca 5,Buses integrados,242035
+2020-11-01,2020,11,Cuenca 6,Buses integrados,941327
+2020-11-01,2020,11,Cuenca 7,Buses integrados,272827
+2020-11-01,2020,11,Cuenca 9,Buses integrados,83899
+2020-11-01,2020,11,Línea A,Metro,7778785
+2020-11-01,2020,11,Línea B,Metro,1167420
+2020-11-01,2020,11,Línea H,Metrocable,40347
+2020-11-01,2020,11,Línea J,Metrocable,195819
+2020-11-01,2020,11,Línea K,Metrocable,207398
+2020-11-01,2020,11,Línea L (Arví),Metrocable,21461
+2020-11-01,2020,11,Línea 1 de buses,Metroplús,1139555
+2020-11-01,2020,11,Línea 2 de buses,Metroplús,176634
+2020-11-01,2020,11,Tranvía de Ayacucho,Tranvía,468391
+2020-12-01,2020,12,Línea A,Metro,12693379
