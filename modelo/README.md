@@ -1,3 +1,5 @@
-# Carpeta modelo
-
-Aquí suben su hoja de cálculo, su notebook, su gráfico y (si hacen la ruta Árbol) su `MODEL_CARD.md`.
+Nuestro modelo usa ______ para predecir ______.
+Qué tan bien funciona: se equivoca en promedio ______ (o: su AUC es ______).
+Lo que hizo la IA: ______.
+Lo que verificamos nosotros: ______.
+Nuestra recomendación: ______.
